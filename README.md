@@ -11,7 +11,7 @@ aboltabol is a free website where people can:
 
 Currently in the design phase.
 
-##Current Status (November 2026)
+## Current Status (November 2026)
 - Designing all main pages in Canva
 - Planning user flows and animations
 - Building the public presence (Instagram + this repo)
@@ -19,7 +19,7 @@ Currently in the design phase.
 
 No code yet — starting with strong design and clear structure.
 
-##Design Direction
+## Design Direction
 - Theme: Y2K, maximalist, girly, very bright
 - Main colours: Purple and pink
 
@@ -29,5 +29,5 @@ No code yet — starting with strong design and clear structure.
 - Feeling: Fun, energetic, a little chaotic, welcoming
 
 - ## Made by
-[Arayna], 16  
+Arayna, 16  
 Building this with zero budget, while studying for exams, because I got tired of seeing gorgeous crochet pieces and having no idea how they were made.
